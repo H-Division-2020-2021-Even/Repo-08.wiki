@@ -6,3 +6,7 @@ vehicles. After researching and studying many robot designs, a spider robot styl
 to the natural movement of a spider and its capability of moving around regardless of the terrain 
 it's facing. In this design, the Spider Robot legs have the same freedom of movement as those of 
 a biological spider. 
+
+The main purpose of moving to legged robots is that they can handle irregular terrain with ease when compared with wheeled robots. It can be done by implementing crawl gait (pattern of movement) in which one leg will be in air and remaining three legs should be in contact with the ground while moving.
+
+The crawl gait (which is also known as quadruped gait), as in a bio-mimic spider bot can be converted into a program and embedded into microcontroller which instructs servo motor to move in desired positions.
