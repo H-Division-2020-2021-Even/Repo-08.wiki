@@ -31,3 +31,4 @@ In order to create this project we will need :
 - Some header connetcors 
 - And the robot body pieces that you need to print them using a 3D printer
 
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Quadruped-Robot-Assembly.jpg?raw=true)
