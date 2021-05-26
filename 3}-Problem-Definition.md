@@ -1,4 +1,19 @@
 
+1] Questions and Answers
+| Sl.No | Questions | Answers | Objective/Constraint/Function |
+|-------|-----------|---------|-------------------------------|
+| 1 | What function must the robot do? | The robot should be able to crawl| Function |
+| 2 | Will it be battery operated or connected directly to electricity? | Battery operated | Objective |
+| 3 | Should the bot be automatic or manual? | Semi-automatic | Objective |
+| 4 | How many legs the robot must have?  | 4 legs | Constraint |
+| 5 | What are the dimensions of the  robot? | 1ft x 1ft x 0.5ft | Constraint |
+| 6 | What should be the weight of the robot? | Less than 1 kg| Constraint |
+| 7 | How much money is the client ready to spend on robot? | Rs. 4000 | Constraint |
+| 8 |  What other functions do you expect from the robot?  | Ability to change its direction according to the user’s need | Function |
+| 9 | Do you want the robot to move backward? | Yes, in case the robot goes in a non-obligatory direction | Function |
+| 10 | What should be the speed of the robot? | one step per second | Contraint |
+| 11 | What other features can be expected? | Obstacle detection | Function |
+
 
 
 
