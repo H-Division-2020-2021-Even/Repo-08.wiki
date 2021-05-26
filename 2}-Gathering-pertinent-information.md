@@ -19,6 +19,8 @@ The crawl gait (which is also known as quadruped gait), as in a bio-mimic spider
 
 You will find quadrupeds abundant in nature, because four legs allow for passive stability, or the ability to stay standing without actively adjusting position. The same is true of robots. A four-legged robot is cheaper and simpler than a robot with more legs, yet it can still achieve stability.
 
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Quadruped-Robot-Assembly.jpg?raw=true)
+
 COMPONENTS :-
 In order to create this project we will need :
 
@@ -31,4 +33,5 @@ In order to create this project we will need :
 - Some header connetcors 
 - And the robot body pieces that you need to print them using a 3D printer
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Quadruped-Robot-Assembly.jpg?raw=true)
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/project%20components.jpg?raw=true)
