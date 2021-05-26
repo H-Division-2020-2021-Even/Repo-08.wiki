@@ -4,7 +4,7 @@ PARTS OF SPIDER BOT
 2) Arduino Sensor Shield V5.0
 3) mePed Robot V2 – Base Kit
 4) Wood kit containing all of the pieces that make up the main structure
-5) MG90S Metal gear servo motor – 8 pcs
+5) MG90S Metal gear servo motor – 12 pcs
 6) SG90 plastic gear servo motor – 1 piece
 7) Screws, nuts, spacers
 8) Sensors and modules
