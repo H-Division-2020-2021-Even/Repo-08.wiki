@@ -1,3 +1,3 @@
-Biomimic Bot 
+BIO MIMIC BOT
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/spider.jpg?raw=true)
