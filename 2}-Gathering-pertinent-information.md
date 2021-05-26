@@ -18,3 +18,15 @@ The crawl gait (which is also known as quadruped gait), as in a bio-mimic spider
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/spider.jpg?raw=true)
 
 You will find quadrupeds abundant in nature, because four legs allow for passive stability, or the ability to stay standing without actively adjusting position. The same is true of robots. A four-legged robot is cheaper and simpler than a robot with more legs, yet it can still achieve stability.
+
+COMPONENTS :-
+In order to create this project we will need :
+
+- The PCB that we've order it from JLCPCB
+- 12 Servo motors as you remember 3 servos for each leg 
+- One Arduino Nano 
+- HC-06 Bluetooth module 
+- One OLED Display screen 
+- 5mm RGB LEDs 
+- Some header connetcors 
+- And the robot body pieces that you need to print them using a 3D printer
