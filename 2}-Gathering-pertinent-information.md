@@ -30,3 +30,5 @@ In order to create this project we will need :
 - 5mm RGB LEDs 
 - Some header connetcors 
 - And the robot body pieces that you need to print them using a 3D printer
+
+https://www.electronicshub.org/wp-content/uploads/2019/08/Quadruped-Robot-Assembly-Images.jpg
