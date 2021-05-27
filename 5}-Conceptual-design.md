@@ -1,4 +1,4 @@
-1] List of all identified functions :
+ # LIST OF ALL IDENTIFIED FUNCTIONS :
 
 | Sl.No |  Functions |
 |-------|------------|
