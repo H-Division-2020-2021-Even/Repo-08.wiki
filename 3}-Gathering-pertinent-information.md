@@ -18,7 +18,7 @@ Using robots nowadays is very common, and people use them in many applications. 
 
 **__![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Quadruped-Robot-Assembly.jpg?raw=true)__**
 
-**_COMPONENTS :-_**
+# COMPONENTS :-
 
 **__In order to create this project we will need_ :_**
 
