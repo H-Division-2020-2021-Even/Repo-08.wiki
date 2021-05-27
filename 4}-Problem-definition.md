@@ -2,7 +2,7 @@
 
 Designing & developing a robot mimicking a spider which can be battery operated & controlled through a mobile app via bluetooth or wifi. The robot must cost less than 4k ,should have the ability to move at speed 1 km/hr & must weigh less than 1 kg.
 
-# 1] Questions and Answers
+# 4.1 Questions and Answers
 | Sl.No | Questions | Answers | Objective/Constraint/Function |
 |-------|-----------|---------|-------------------------------|
 | 1 | What function must the robot do? | The robot should be able to crawl| Function |
@@ -17,7 +17,7 @@ Designing & developing a robot mimicking a spider which can be battery operated 
 | 10 | What should be the speed of the robot? | one step per second | Constraint |
 | 11 | What other features can be expected? | Obstacle detection | Function |
 
-# 2] Functions
+# 4.2 Functions
 | Sl.No |    Functions    |
 |-------|-----------------|
 | 1 | The bot should be able to crawl |
@@ -25,13 +25,13 @@ Designing & developing a robot mimicking a spider which can be battery operated 
 | 3 | Obstacle detection |
 | 4 | Movement of bot on user demand |
 
-# 3] Objectives
+# 4.3 Objectives
 | Sl.No | Objectives |
 |-------|------------|
 | 1 | Battery operated |
 | 2 | Semi-automatic |
 
-# 4] Constraints
+#  4.4 Constraints
 | Sl.No. | Constraints |
 |--------|-------------|
 | 1 | 4 legged bot |
