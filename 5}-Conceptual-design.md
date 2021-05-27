@@ -1,1 +1,5 @@
-1] List of all identified functions
+# CONCEPTUAL DESSIGN
+
+# ESTABLISHING FUNCTIONS
+
+
