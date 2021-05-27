@@ -15,19 +15,14 @@
 
 | S1.No | Movement Bot | Obstacle Detection| Casing | 
 |-------|--------------|-------------------|--------|
-| 1 | 
-| 2 |
-| 3 | 
-| 4 |
-| 5 |
-| 6 |
+| 1 | Move Backward | Detect Free Space | Controlling Through A Remote |
+| 2 | Movement of bot on user demand  | Alert user when obstacle is detected | Plastic |
+
 
 # 5.3 MORPHOLOGICAL CHART :
+
 | S1.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|---------|---------|---------|
-| 1 |
-| 2 
-| 3
-| 4
-| 5
-| 6
+| 1 | Detect obstacles | Arduino Sensor | Ultrasonic  Sensor | IR sensor | LDR sensor |
+| 2 | Movement of bot | Servo Motors | Stepper Motors | Dc Motors | 
+| 3 | Casing | Metallic | Fiber | Wooden | Plastic |
