@@ -20,10 +20,10 @@ Designing & developing a robot mimicking a spider which can be battery operated 
 # 2] Functions
 | Sl.No |    Functions    |
 |-------|-----------------|
-| 1 | The robot should be able to crawl |
-| 2 | The robot should move backward |
+| 1 | The bot should be able to crawl |
+| 2 | The bot should be able to move backward |
 | 3 | Obstacle detection |
-| 4 | Movement of robot on user demand |
+| 4 | Movement of bot on user demand |
 
 # 3] Objectives
 | Sl.No | Objectives |
@@ -37,5 +37,5 @@ Designing & developing a robot mimicking a spider which can be battery operated 
 | 1 | 4 legged bot |
 | 2 | Maximum weight of bot should be 1 kg |
 | 3 | Budget must be around Rs.4000 |
-| 4 | Speed of the robot should be 1 step per second |
-| 5 | Dimensions of robot are 1ft x 1ft x 0.5ft |
+| 4 | Speed of the bot should be 1 step per second |
+| 5 | Dimensions of bot are 1ft x 1ft x 0.5ft |
