@@ -17,7 +17,7 @@ Designing & developing a robot mimicking a spider which can be battery operated 
 | 10 | What should be the speed of the robot? | one step per second | Constraint |
 | 11 | What other features can be expected? | Obstacle detection | Function |
 
-# 4.2 Functions
+#4.2 Functions 
 | Sl.No |    Functions    |
 |-------|-----------------|
 | 1 | The bot should be able to crawl |
