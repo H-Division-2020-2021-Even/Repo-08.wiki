@@ -14,8 +14,33 @@ Designing & developing a robot mimicking a spider which can be battery operated 
 | 7 | How much money is the client ready to spend on robot? | Rs. 4000 | Constraint |
 | 8 |  What other functions do you expect from the robot?  | Ability to change its direction according to the user’s need | Function |
 | 9 | Do you want the robot to move backward? | Yes, in case the robot goes in a non-obligatory direction | Function |
-| 10 | What should be the speed of the robot? | one step per second | Contraint |
+| 10 | What should be the speed of the robot? | one step per second | Constraint |
 | 11 | What other features can be expected? | Obstacle detection | Function |
+
+2] Functions
+| Sl.No |    Functions    |
+|-------|-----------------|
+| 1 | The robot should be able to crawl |
+| 2 | The robot should move backward |
+| 3 | Obstacle detection |
+| 4 | Movement of robot on user demand |
+
+3] Objectives
+| Sl.No | Objectives |
+|-------|------------|
+| 1 | Battery operated |
+| 2 | Semi-automatic |
+
+4] constraints
+| Sl.No. | Constraints |
+|--------|-------------|
+| 1 | 4 legged bot |
+| 2 | Maximum weight of bot should be 1 kg |
+| 3 | Budget must be around Rs.4000 |
+| 4 | Speed of the robot should be 1 step per second |
+| 5 | Dimensions of robot are 1ft x 1ft x 0.5ft |
+
+
 
 
 
