@@ -1,0 +1,41 @@
+PROBLEM DEFINITION 
+
+Designing & developing a robot mimicking a spider which can be battery operated & controlled through a mobile app via bluetooth or wifi. The robot must cost less than 4k ,should have the ability to move at speed 1 km/hr & must weigh less than 1 kg.
+
+1] Questions and Answers
+| Sl.No | Questions | Answers | Objective/Constraint/Function |
+|-------|-----------|---------|-------------------------------|
+| 1 | What function must the robot do? | The robot should be able to crawl| Function |
+| 2 | Will it be battery operated or connected directly to electricity? | Battery operated | Objective |
+| 3 | Should the bot be automatic or manual? | Semi-automatic | Objective |
+| 4 | How many legs the robot must have?  | 4 legs | Constraint |
+| 5 | What are the dimensions of the  robot? | 1ft x 1ft x 0.5ft | Constraint |
+| 6 | What should be the weight of the robot? | Less than 1 kg| Constraint |
+| 7 | How much money is the client ready to spend on robot? | Rs. 4000 | Constraint |
+| 8 |  What other functions do you expect from the robot?  | Ability to change its direction according to the user’s need | Function |
+| 9 | Do you want the robot to move backward? | Yes, in case the robot goes in a non-obligatory direction | Function |
+| 10 | What should be the speed of the robot? | one step per second | Constraint |
+| 11 | What other features can be expected? | Obstacle detection | Function |
+
+2] Functions
+| Sl.No |    Functions    |
+|-------|-----------------|
+| 1 | The robot should be able to crawl |
+| 2 | The robot should move backward |
+| 3 | Obstacle detection |
+| 4 | Movement of robot on user demand |
+
+3] Objectives
+| Sl.No | Objectives |
+|-------|------------|
+| 1 | Battery operated |
+| 2 | Semi-automatic |
+
+4] constraints
+| Sl.No. | Constraints |
+|--------|-------------|
+| 1 | 4 legged bot |
+| 2 | Maximum weight of bot should be 1 kg |
+| 3 | Budget must be around Rs.4000 |
+| 4 | Speed of the robot should be 1 step per second |
+| 5 | Dimensions of robot are 1ft x 1ft x 0.5ft |
