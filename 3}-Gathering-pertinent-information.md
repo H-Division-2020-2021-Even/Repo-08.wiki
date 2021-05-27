@@ -9,30 +9,30 @@ Using robots nowadays is very common, and people use them in many applications. 
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/spider.jpg?raw=true)
 
-**__The main purpose of moving to legged robots is that they can handle irregular terrain with ease when compared with wheeled robots. It can be done by implementing crawl gait (pattern of movement) in which one leg will be in air and remaining three legs should be in contact with the ground while moving.__**
+The main purpose of moving to legged robots is that they can handle irregular terrain with ease when compared with wheeled robots. It can be done by implementing crawl gait (pattern of movement) in which one leg will be in air and remaining three legs should be in contact with the ground while moving.
 
-**__The crawl gait (which is also known as quadruped gait), as in a bio-mimic spider bot can be converted into a program and embedded into microcontroller which instructs servo motor to move in desired positions.__**
+The crawl gait (which is also known as quadruped gait), as in a bio-mimic spider bot can be converted into a program and embedded into microcontroller which instructs servo motor to move in desired positions.
 
 
-**__You will find quadrupeds abundant in nature, because four legs allow for passive stability, or the ability to stay standing without actively adjusting position. The same is true of robots. A four-legged robot is cheaper and simpler than a robot with more legs, yet it can still achieve stability.__**
+You will find quadrupeds abundant in nature, because four legs allow for passive stability, or the ability to stay standing without actively adjusting position. The same is true of robots. A four-legged robot is cheaper and simpler than a robot with more legs, yet it can still achieve stability.
 
-**__![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Quadruped-Robot-Assembly.jpg?raw=true)__**
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Quadruped-Robot-Assembly.jpg?raw=true)
 
 # COMPONENTS :-
 
-**__In order to create this project we will need_ :_**
+In order to create this project we will need:
 
-**_* _The PCB that we've order it from JLCPCB__**
-**_* _12 Servo motors as you remember 3 servos for each leg__**
-**_* _One Arduino Nano_ _**
-**_* _HC-06 Bluetooth module_ _**
-**_* _One OLED Display screen_ _**
-**_* _5mm RGB LEDs_ _**
-**_* _Some header connectors_ _**
-**_* _And the robot body pieces that you need to print them using a 3D printer__**
+* The PCB that we've order it from JLCPCB
+* 12 Servo motors as you remember 3 servos for each leg
+* One Arduino Nano
+* HC-06 Bluetooth module
+* One OLED Display screen
+* 5mm RGB LEDs
+* Some header connectors
+* And the robot body pieces that you need to print them using a 3D printer
 
 
-**_![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/project%20components.jpg?raw=true)_**
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/project%20components.jpg?raw=true)
 
 
 
