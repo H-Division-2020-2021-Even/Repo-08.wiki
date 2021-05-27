@@ -1,4 +1,4 @@
- # LIST OF ALL IDENTIFIED FUNCTIONS :
+ #  5.1 LIST OF ALL IDENTIFIED FUNCTIONS :
 
 | Sl.No |  Functions |
 |-------|------------|
@@ -11,3 +11,23 @@
 | 7 | Casing |
 | 8 |  Mechanical support for legs |
 
+# 5.2 FUNCTION TREE :
+
+| S1.No | Movement Bot | Obstacle Detection| Casing | 
+|-------|--------------|-------------------|--------|
+| 1 | 
+| 2 |
+| 3 | 
+| 4 |
+| 5 |
+| 6 |
+
+# 5.3 MORPHOLOGICAL CHART :
+| S1.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
+|-------|--------------|---------|---------|---------|---------|
+| 1 |
+| 2 
+| 3
+| 4
+| 5
+| 6
