@@ -25,4 +25,5 @@
 |-------|--------------|---------|---------|---------|---------|
 | 1 | Detect obstacles | Arduino Sensor | Ultrasonic  Sensor | IR sensor | LDR sensor |
 | 2 | Movement of bot | Servo Motors | Stepper Motors | Dc Motors | 
-| 3 | Casing | Metallic | Fiber | Wooden | Plastic |
+| 3 | Speed control    | Potentiometer | ESC | Brushless DC motor |
+| 4 | Casing | Metallic | Fiber | Wooden | Plastic |
