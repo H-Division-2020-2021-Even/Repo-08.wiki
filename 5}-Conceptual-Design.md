@@ -23,7 +23,7 @@
 
 | S1.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|---------|---------|---------|
-| 1 | Detect obstacles | Proximity sensor <https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/proximity%20sensor.jpeg> | Ultrasonic  Sensor | IR sensor | LDR sensor |
+| 1 | Detect obstacles | Proximity sensor ![]https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/proximity%20sensor.jpeg?raw=true| Ultrasonic  Sensor | IR sensor | LDR sensor |
 | 2 | Movement of bot | Servo Motors | Stepper Motors | Dc Motors | 
 | 3 | Speed control    | Potentiometer | ESC | Brushless DC motor |
 | 4 | Casing | Metallic | Fiber | Wooden | Plastic |
