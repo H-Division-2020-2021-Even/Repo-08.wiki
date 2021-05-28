@@ -22,7 +22,7 @@
 # 5.3 MORPHOLOGICAL CHART :
 
 | S1.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
-|-------|--------------|---------|---------|---------|---------|
+|-------|--------------|---------|-------|---------|---------|
 | 1 | Detect obstacles | Proximity sensor ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/proximity%20sensor.jpeg?raw=true)| Ultrasonic  Sensor ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/ultrasonic-sensor.jpg) | IR sensor ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/IR%20sensor.jpg) | LDR sensor ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/LDR.jpg) |
 | 2 | Movement of bot | Servo Motors ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/servo-motor.jpg)| Stepper Motors ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/stepper%20motor.gif) | Dc Motors ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/DC%20motor.jpg)| 
 | 3 | Speed control    | Potentiometer ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Potentiometer.jpg)| ESC ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/ESC.jpg)| Brushless DC motor ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/brushless%20DC%20motor.jpeg) |
