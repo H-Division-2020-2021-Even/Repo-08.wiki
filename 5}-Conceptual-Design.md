@@ -6,9 +6,9 @@
 | 2 | Taking action accordingly |
 | 3 | Detect free space |
 | 4 | Movement of bot through app |
-| 6 | Move backward |
-| 7 | Casing |
-| 8 |  Mechanical support for legs |
+| 5 | Move backward |
+| 6 | Casing |
+| 7 |  Mechanical support for legs |
 
 # 5.2 FUNCTION TREE :
 
