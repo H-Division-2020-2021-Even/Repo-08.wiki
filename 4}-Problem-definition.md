@@ -1,6 +1,4 @@
- # PROBLEM DEFINITION 
 
-Designing & developing a robot mimicking a spider which can be battery operated & controlled through a mobile app via bluetooth or wifi. The robot must cost less than 4k ,should have the ability to move at speed 1 km/hr & must weigh less than 1 kg.
 
 # 4.1 Questions and Answers
 | Sl.No | Questions | Answers | Objective/Constraint/Function |
@@ -39,3 +37,8 @@ Designing & developing a robot mimicking a spider which can be battery operated 
 | 3 | Budget must be around Rs.4000 |
 | 4 | Speed of the bot should be 1 step per second |
 | 5 | Dimensions of bot are 1ft x 1ft x 0.5ft |
+
+# 4.5 Problem definition
+
+Designing & developing a robot which mimics a quadrupedal spider. The robot moves on user demand and can detect obstacles. It is semi-automatic and  battery operated. The robot must cost around Rs.4000. It should have the ability to move with a speed of one step per second and must weigh less than 1 kg.
+
