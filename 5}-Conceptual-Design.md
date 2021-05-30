@@ -16,6 +16,7 @@
 # 5.3 LIST OF ALL IDENTIFIED SUB-FUNCTIONS 
 1. Casing unit
 2. Obstacle detection unit
+3. Movement of bot
 
 
 
