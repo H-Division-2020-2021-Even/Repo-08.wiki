@@ -40,5 +40,5 @@
 
 # 4.5 Problem definition
 
-Designing & developing a robot which mimics a quadrupedal spider. The robot moves on user demand and can detect obstacles. It is semi-automatic and  battery operated. The robot must cost around Rs.4000. It should have the ability to move with a speed of one step per second and must weigh less than 1 kg.
+Designing a robot which mimics spider. The robot should have the ability to sense the obstacle and it should be able to take one step per second . It should be semi-automatic and  battery operated. The robot must cost around Rs.4000. The dimensions of bot should be 1ft x 1ft x 0.5ft and it should weigh less than 1 kg.
 
