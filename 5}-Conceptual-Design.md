@@ -12,10 +12,7 @@
 
 # 5.2 FUNCTION TREE :
 
-| S1.No | Movement Bot | Obstacle Detection| Casing | 
-|-------|--------------|-------------------|--------|
-| 1 | Move Backward | Detect Free Space | Controlling Through A Remote |
-| 2 | Movement of bot on user demand  | Alert user when obstacle is detected | Plastic |
+
 
 
 # 5.3 MORPHOLOGICAL CHART :
