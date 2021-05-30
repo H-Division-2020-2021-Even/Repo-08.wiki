@@ -13,10 +13,13 @@
 # 5.2 FUNCTION TREE :
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Function%20tree.png?raw=true)
 
+# 5.3 LIST OF ALL IDENTIFIED SUB-FUNCTIONS 
+1. Casing unit
+2. Obstacle detection unit
 
 
 
-# 5.3 MORPHOLOGICAL CHART :
+# 5.4 MORPHOLOGICAL CHART :
 
 | S1.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|-------|---------|---------|
