@@ -28,3 +28,8 @@
 | 2 | Movement of bot | Servo motors ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Servo-Motor.jpg?raw=true)| Stepper Motors ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/stepper%20motor.gif) | Dc Motors ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/DC%20motor.jpg)| 
 | 3 | Speed control | Potentiometer ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Potentiometer.jpg)| ESC ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/ESC.jpg)| Brushless DC motor ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/brushless%20DC%20motor.jpeg) |
 | 4 | Casing | Metallic ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/metallic%20casing.jpg) | Fiber ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/fiber%20casing.jpg) | Wooden ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/wooden%20casing.jpg)| Plastic ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/plastic.jpg)|
+
+# 5.5 Concept generation
+
+1] Spider bot leg
+
