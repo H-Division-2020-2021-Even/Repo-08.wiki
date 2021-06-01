@@ -29,10 +29,11 @@
 | 3 | Speed control | Potentiometer ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Potentiometer.jpg)| ESC ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/ESC.jpg)| Brushless DC motor ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/brushless%20DC%20motor.jpeg) |
 | 4 | Casing | Metallic ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/metallic%20casing.jpg) | Fiber ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/fiber%20casing.jpg) | Wooden ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/wooden%20casing.jpg)| Plastic ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/plastic.jpg)|
 
-# 5.5 CONCEPT GENATRATION
+# 5.5 CONCEPT GENATRATION :
 
-1] Spider bot leg
-| Image 1 | Image 2                 |
-|---------|-------------------------|
+# 1] SPIDER BOT LEG:
+
+| Image 1 | Image 2 |
+|---------|---------|
 | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/spider%20bot%20leg.jpg?raw=true) | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/c6337b32-1337-440f-bdfe-1bc9092f544d.jpg?raw=true) |
 
