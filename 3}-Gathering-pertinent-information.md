@@ -18,7 +18,7 @@ You will find quadrupeds abundant in nature, because four legs allow for passive
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Quadruped-Robot-Assembly.jpg?raw=true)
 
-# COMPONENTS :-
+# 3.1 COMPONENTS :-
 
 In order to create this project we will need:
 
