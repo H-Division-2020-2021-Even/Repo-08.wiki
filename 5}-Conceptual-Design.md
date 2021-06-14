@@ -1,4 +1,4 @@
- #  5.1 LIST OF ALL IDENTIFIED FUNCTIONS :
+ #  LIST OF ALL IDENTIFIED FUNCTIONS :
 
 | Sl.No |  Functions |
 |-------|------------|
@@ -10,7 +10,7 @@
 | 6 | Casing |
 | 7 |  Mechanical support for legs |
 
-# 5.4 MORPHOLOGICAL CHART :
+#  MORPHOLOGICAL CHART :
 
 | S1.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|-------|---------|---------|
@@ -19,7 +19,7 @@
 | 3 | Speed control | Potentiometer ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Potentiometer.jpg)| ESC ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/ESC.jpg)| Brushless DC motor ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/brushless%20DC%20motor.jpeg) |
 | 4 | Casing | Metallic ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/metallic%20casing.jpg) | Fiber ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/fiber%20casing.jpg) | Wooden ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/wooden%20casing.jpg)| Plastic ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/plastic.jpg)|
 
-# 5.5 CONCEPT GENATRATION :
+#  CONCEPT GENATRATION :
 
 # 1] SPIDER BOT LEG:
 
