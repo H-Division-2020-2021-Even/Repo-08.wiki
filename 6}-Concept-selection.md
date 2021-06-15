@@ -29,7 +29,7 @@
 
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|---------|
-|Size| |     |Size is compact|Comparetively large|Size is compact|
+|| |     |||
 |Cost|5|Datum|Fits in the budget|Much higher than budget|A bit higher than budget|
 |User control|7|Datum|Remote controlled(No turning mechanism)|Easily controllable by remote|Gesture controlled|
 |Sensing of obstacles|9|Datum|Senses an obstacle in front(and stops)|Senses an obstacle in front(and stops)|Senses the obstacle in front but not able to halt at minimum distance|
