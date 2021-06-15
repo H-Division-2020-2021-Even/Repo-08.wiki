@@ -1,14 +1,14 @@
-# FUNCTION TREE 
+# 7.1 FUNCTION TREE 
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Function%20tree.png?raw=true)
 
-# LIST OF ALL IDENTIFIED SUB-FUNCTIONS 
+# 7.2 LIST OF ALL IDENTIFIED SUB-FUNCTIONS 
 
 1. Casing unit
 2. Obstacle detection unit
 3. Movement of bot
 
-# INTERACTION BETWEEN SUB-SYSTEMS
+# 7.3 INTERACTION BETWEEN SUB-SYSTEMS
 
 # 1] Casing Unit
 
