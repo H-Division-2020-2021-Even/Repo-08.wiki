@@ -15,8 +15,8 @@
 | Casing unit | Interactions | Obstacle detection unit | Movement unit |Justification|
 |-------------|--------------|-------------------------|---------------|-------------|
 | | Material | Yes | Yes |It can easily detect the objects and stop and their is a material transfer between movement unit from casing unit|
-| | Energy | No  | No |there isn't any energy required as it can stop on detecting the obstacle there is no transfer of energy from movement unit to casing unit| 
-| | Data | No | No |
+| | Energy | No  | No |there isn't any energy required as it can stop on detecting the obstacle there is no transfer of energy in obstacle unit or  movement unit to casing unit| 
+| | Data | No | No | There is no data transfer in obstacle unit or movement unit to casing unit|
 | | Spatial | Yes | Yes | 
 
 # 2] Obstacle detection unit
