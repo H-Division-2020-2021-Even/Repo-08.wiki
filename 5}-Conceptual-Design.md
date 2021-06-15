@@ -30,6 +30,8 @@ CONCEPT 1:
 
 CONCEPT 2:
 
-SPIDER DESIGN:
-
+SPIDER DESIGN
+|---------------------------------------------------------------------------------------|
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%20DESIGN.jpg)
+
+
