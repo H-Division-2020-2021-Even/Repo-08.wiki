@@ -13,8 +13,8 @@
 |Weight|7 |
 |Speed of the bot| 8|
 
-|Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
-|----------|---------|---------|---------|---------|---------|
+|Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|Justification|
+|----------|---------|---------|---------|---------|---------|-------------|
 |Size| 9| + | -| - |datum |
 |Cost|5 |    + |- |+  |datum |
 |User control|6 |-|+ | +|datum |
