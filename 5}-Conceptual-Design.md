@@ -1,4 +1,4 @@
- #  LIST OF ALL IDENTIFIED FUNCTIONS :
+ #  5.1 LIST OF ALL IDENTIFIED FUNCTIONS :
 
 | Sl.No |  Functions |
 |-------|------------|
@@ -10,7 +10,7 @@
 | 6 | Casing |
 | 7 |  Mechanical support for legs |
 
-#  MORPHOLOGICAL CHART :
+#  5.2 MORPHOLOGICAL CHART :
 
 | S1.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|-------|---------|---------|
@@ -19,7 +19,7 @@
 | 3 | Speed control | Potentiometer ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Potentiometer.jpg)| ESC ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/ESC.jpg)| Brushless DC motor ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/brushless%20DC%20motor.jpeg) | Dual gang POT ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/pot_1-1000x1000.jpg?raw=true) |
 | 4 | Casing | Metallic ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/metallic%20casing.jpg) | Fiber ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/fiber%20casing.jpg) | Wooden ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/wooden%20casing.jpg)| Plastic ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/plastic.jpg)|
 
-#  CONCEPT GENATRATION 
+# 5.3 CONCEPT GENATRATION 
 
 
 CONCEPT 1: 
