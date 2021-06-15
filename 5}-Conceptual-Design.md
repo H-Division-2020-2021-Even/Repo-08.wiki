@@ -41,9 +41,17 @@ CONCEPT 3:
 
 It can detect obstacles using IR sensor.
 
-Source:https://create.arduino.cc/projecthub/Varun2905/quadruped-robot-5646bc?ref=search&ref_id=spider%20robot&offset=2
+Source:https://www.thingiverse.com/thing:2874525
 
 CONCEPT 4:
+
+|   BOT DESIGN   |       TOP VIEW    |
+|----------------|-------------------|
+| ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/cheetah.jpg?raw=true) | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/cheetah.jpg?raw=true) |
+
+It can detect obstacles using HC-SR04 Ultrasonic sensor.
+
+Source:https://create.arduino.cc/projecthub/jegatheesan/baby-mit-cheetah-robot-v2-autonomous-and-rc-db9732
 
 
 
