@@ -31,10 +31,10 @@
 |----------|---------|----------------|-----------------|------------------|-----------------|
 |      Size    | 7|   datum |comparetively larger|compact in size |larger in size|
 |Cost|5|datum|higher then the budget|fits in the budget|higher then the budget|
-|User control|6|datum||||
-|Sensing of obstacles||||||
-|Weight||||||
-|Speed of the bot||||||
+|User control|6|datum|remote control|easily controlled by remote||
+|Sensing of obstacles|9|datum||||
+|Weight|7|datum|easily moves around(light weight)|bit heavy in weight |weights as expected|
+|Speed of the bot|8|datum|walks slowly|moves a bit quickly|speed is not as expected|
 
 ## **6.3 Selected Design**
 
