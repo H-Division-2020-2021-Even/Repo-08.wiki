@@ -22,12 +22,13 @@
 #  CONCEPT GENATRATION 
 
 
-Concept 1: 
+CONCEPT 1: 
+
 |     Spider bot    | Robot leg |
 | ----------------- | --------- |
 |     ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/857.jpg?raw=true)    | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/857(2).jpg?raw=true) |
 
-conept 2:
+CONCEPT 2:
 
 SPIDER DESIGN:
 
