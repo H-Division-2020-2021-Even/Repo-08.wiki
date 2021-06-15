@@ -17,13 +17,13 @@
 | | Material | Yes | Yes |It can easily detect the objects and stop and their is a material transfer between movement unit from casing unit|
 | | Energy | No  | No |there isn't any energy required as it can stop on detecting the obstacle there is no transfer of energy in obstacle unit or  movement unit to casing unit| 
 | | Data | No | No | There is no data transfer in obstacle unit or movement unit to casing unit|
-| | Spatial | Yes | Yes | 
+| | Spatial | Yes | Yes | The spatial interaction materialize between both movement unit and casing unit as it includes arrangement comparable to casing unit|
 
 # 2] Obstacle detection unit
 
 | Obstacle detection unit | Interactions | Casing unit | Movement unit |
 |-------------------------|--------------|-------------|---------------|
-| | Material | No | No |
+| | Material | No | No |There is no material interaction between movement and casing unit|
 | | Energy | No | No |
 | | Data | No | Yes |
 | | Spatial | No |  Yes |
