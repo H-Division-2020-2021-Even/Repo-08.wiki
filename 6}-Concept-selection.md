@@ -29,7 +29,7 @@
 
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|---------|
-|          | |     |||
+|      Size    | |     |||
 |Cost||||||
 |User control||||||
 |Sensing of obstacles||||||
