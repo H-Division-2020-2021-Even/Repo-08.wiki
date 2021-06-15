@@ -15,12 +15,12 @@
 
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|---------|
-|Size| |Datum| |  | |
-|Cost|5|Datum| |  | |
-|User control|7|Datum| | | |
-|Sensing of obstacles| |Datum| | |  |
-|Weight|6|Datum| |  | |
-|Speed of the bot| |Datum|  | | |
+|Size| |     | |  | |
+|Cost| |     | |  | |
+|User control| |  | | | |
+|Sensing of obstacles| |    | | |  |
+|Weight|| | |  | |
+|Speed of the bot| |    |  | | |
 |+ Score|||  |  |  |
 |- Score|||  |  |  |
 |Total  |||  |  |  |
