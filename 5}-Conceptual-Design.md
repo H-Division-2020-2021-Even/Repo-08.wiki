@@ -31,5 +31,4 @@ conept 2:
 
 SPIDER DESIGN:
 
-[https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%20DESIGN.jpg](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%20DESIGN.jpg)
-
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%20DESIGN.jpg)
