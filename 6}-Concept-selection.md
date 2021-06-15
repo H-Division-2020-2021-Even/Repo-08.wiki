@@ -6,24 +6,24 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|Size|9 |
+|Size|8 |
 |Cost|5 |
 |User control| 6|
-|Sensing of obstacles| |
+|Sensing of obstacles| 9|
 |Weight|7 |
 |Speed of the bot| 8|
 
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|---------|
-|Size| 9| + | -| - |datum |
+|Size|8| ++ |--| - |datum |
 |Cost|5 |    + |- |- |datum |
-|User control|6 |-|+ | +|datum |
-|Sensing of obstacles| |    | | |  |
-|Weight|7| +|+ |+  |datum |
-|Speed of the bot|8 | +   | - | +| datum|
-|+ Score||29| 7 | 26 | - |
-|- Score||6|  22| 9 |  -|
-|Total  ||35| 29 |35  |-  |
+|User control|6 |-|++ | +|datum |
+|Sensing of obstacles|9 |  +  | +|-- | datum |
+|Weight|7| +|+ |++  |datum |
+|Speed of the bot|8 | --   | - | +| datum|
+|+ Score||31|28| 28 |  - |
+|- Score||22|29| | 31| -|
+|Total | |9|| -1|-3 |-  |
 
 ## **6.2 Justification**
 
