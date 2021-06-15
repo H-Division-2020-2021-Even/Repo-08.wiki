@@ -6,16 +6,16 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|Size| |
-|Cost| |
-|User control| |
+|Size|9 |
+|Cost|5 |
+|User control| 6|
 |Sensing of obstacles| |
-|Weight| |
-|Speed of the bot| |
+|Weight|7 |
+|Speed of the bot| 8|
 
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|---------|
-|Size| |     | |  | |
+|Size| 9| + | -| - |datum |
 |Cost| |     | |  | |
 |User control| |  | | | |
 |Sensing of obstacles| |    | | |  |
