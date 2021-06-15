@@ -13,17 +13,17 @@
 |Weight|7 |
 |Speed of the bot| 8|
 
-|Objectives|Weightage|Concept 1|Concept 2|Concept 3|
-|----------|---------|---------|---------|---------|
-|Size|8| ++ |--| - |
-|Cost|5 |    + |- |- |
-|User control|6 |-|++ | +|
-|Object detection|9 |  +  | +|-- | 
-|Weight|7| +|+ |++  |datum |
-|Speed of the bot|8 | --   | - | +|
-|+ Score||31|28| 28 |  
-|- Score||22|29| 31| 
-|Total | |9|-1|-3|
+|Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
+|----------|---------|---------|---------|---------|---------|
+|Size|8|Datum|++ |--| - |
+|Cost|5 | Datum|   + |- |- |
+|User control|6 |Datum|-|++ | +|
+|Object detection|9 |Datum|  +  | +|-- | 
+|Weight|7|Datum|+|+ |++  |
+|Speed of the bot|8 |Datum|--|-| +|
+|+ Score|||31|28| 28 |  
+|- Score|||22|29| 31| 
+|Total |||9|-1|-3|
 
 ## **6.2 Justification**
 
