@@ -12,9 +12,9 @@
 
 # 1] Casing Unit
 
-| Casing unit | Interactions | Obstacle detection unit | Movement unit |
-|-------------|--------------|-------------------------|---------------|
-| | Material | Yes | Yes |
+| Casing unit | Interactions | Obstacle detection unit | Movement unit |Justification|
+|-------------|--------------|-------------------------|---------------|-------------|
+| | Material | Yes | Yes |It can easily detect the objects and stop and their is a material transfer between movement unit from casing unit|
 | | Energy | No  | No |
 | | Data | No | No |
 | | Spatial | Yes | Yes | 
