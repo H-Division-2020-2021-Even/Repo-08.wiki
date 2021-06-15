@@ -38,5 +38,7 @@ CONCEPT 3:
 |     SPIDER BOT      |         TOP VIEW          |          SIDE VIEW          |
 |---------------------|---------------------------|-----------------------------|
 | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/concept.JPG?raw=true) | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/top%20view.jpeg?raw=true) | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/side%20view.jpeg?raw=true) |
+It can detect objects using IR sensor
+Sources:https://create.arduino.cc/projecthub/Varun2905/quadruped-robot-5646bc?ref=search&ref_id=spider%20robot&offset=2
 
 
