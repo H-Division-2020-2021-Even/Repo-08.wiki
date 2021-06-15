@@ -33,5 +33,5 @@
 |Cost||||||
 |User control||||||
 |Sensing of obstacles||||||
-|Weight|6|Datum|Light weight|Heavy to move around|Around the expected weight|
-|Speed of the bot|8|Datum|Walks at slow pace|Higher speed than datum|Does not satisfy the expected speed|
+|Weight||||||
+|Speed of the bot||||||
