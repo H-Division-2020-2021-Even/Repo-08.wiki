@@ -35,4 +35,4 @@
 | | Material | No | No |There is no transfer of materials to movement unit from either obstacle detection unit or casing unit|
 | | Energy | No | No |There is no transfer of energy to movement unit from either obstacle detection or casing unit|
 | | Data | No | Yes |Obstacle detection unit detects the obstacle and transfer data to movement unit and lets it know if their is a free space to move ahead but their is no data transfer between movement unit and casing unit|
-| | Spatial | Yes | No |
+| | Spatial | Yes | No |There is a spatial interaction between the movement unit and casing unit as movement unit comprises the arrangement with the casing unit|
