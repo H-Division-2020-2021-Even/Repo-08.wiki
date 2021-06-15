@@ -29,9 +29,9 @@
 
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|---------|
-|| |     |||
-|Cost|5|Datum||Much higher than budget|A bit higher than budget|
-|User control|7|Datum|Remote controlled(No turning mechanism)|Easily controllable by remote|Gesture controlled|
-|Sensing of obstacles|9|Datum|Senses an obstacle in front(and stops)|Senses an obstacle in front(and stops)|Senses the obstacle in front but not able to halt at minimum distance|
+|          | |     |||
+|Cost||||||
+|User control||||||
+|Sensing of obstacles||||||
 |Weight|6|Datum|Light weight|Heavy to move around|Around the expected weight|
 |Speed of the bot|8|Datum|Walks at slow pace|Higher speed than datum|Does not satisfy the expected speed|
