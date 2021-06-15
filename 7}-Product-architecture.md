@@ -1,0 +1,38 @@
+# FUNCTION TREE 
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Function%20tree.png?raw=true)
+
+# LIST OF ALL IDENTIFIED SUB-FUNCTIONS 
+
+1. Casing unit
+2. Obstacle detection unit
+3. Movement of bot
+
+# INTERACTION BETWEEN SUB-SYSTEMS
+
+# 1] Casing Unit
+
+| Casing unit | Interactions | Obstacle detection unit | Movement unit |
+|-------------|--------------|-------------------------|---------------|
+| | Material | Yes | Yes |
+| | Energy | No  | No |
+| | Data | No | No |
+| | Spatial | Yes | Yes | 
+
+# 2] Obstacle detection unit
+
+| Obstacle detection unit | Interactions | Casing unit | Movement unit |
+|-------------------------|--------------|-------------|---------------|
+| | Material | No | No |
+| | Energy | No | No |
+| | Data | No | Yes |
+| | Spatial | No |  Yes |
+
+# 3] Movement unit
+
+| Movement unit | Interactions | Casing unit | Obstacle detection unit |
+|---------------|--------------|-------------|-------------------------|
+| | Material | No | No |
+| | Energy | No | No |
+| | Data | No | Yes |
+| | Spatial | Yes | No |
