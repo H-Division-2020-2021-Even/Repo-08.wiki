@@ -41,4 +41,4 @@
 ### **Concept 1**
 | Spider Bot | Robot leg |
 |------------|-----------|
-|![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/857.jpg?raw=true)|
+|![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/857.jpg?raw=true)|![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/857(2).jpg?raw=true)|
