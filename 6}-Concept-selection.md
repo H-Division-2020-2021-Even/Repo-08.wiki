@@ -35,3 +35,7 @@
 |Sensing of obstacles||||||
 |Weight||||||
 |Speed of the bot||||||
+
+## **6.3 Selected Design**
+
+### **Concept 1**
