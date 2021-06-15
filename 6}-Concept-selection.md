@@ -22,8 +22,8 @@
 |Weight|7| +|+ |++  |datum |
 |Speed of the bot|8 | --   | - | +| datum|
 |+ Score||31|28| 28 |  - |
-|- Score||22|29| | 31| -|
-|Total | |9|| -1|-3 |-  |
+|- Score||22|29| 31| -|
+|Total | |9|-1|-3|-
 
 ## **6.2 Justification**
 
