@@ -1,6 +1,6 @@
 # **CONCEPT SELECTION**
 
-## **5.1 Pugh Chart**
+## **6.1 Pugh Chart**
 
  Weightage for the selected objectives:
 
@@ -25,7 +25,7 @@
 |- Score|||  |  |  |
 |Total  |||  |  |  |
 
-## **5.2 Justification**
+## **6.2 Justification**
 
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|---------|
