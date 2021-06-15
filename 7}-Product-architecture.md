@@ -21,8 +21,8 @@
 
 # 2] Obstacle detection unit
 
-| Obstacle detection unit | Interactions | Casing unit | Movement unit |
-|-------------------------|--------------|-------------|---------------|
+| Obstacle detection unit | Interactions | Casing unit | Movement unit |Justification|
+|-------------------------|--------------|-------------|---------------|-------------|
 | | Material | No | No |There is no material interaction between movement and casing unit|
 | | Energy | No | No |There is no transfer of energy from movement to casing unit from obstacle detection unit|
 | | Data | No | Yes |As the data permits the bot to know the obstacle and free space so that it can move ahead and there's a data transfer obstacle between obstacle detection unit to movement unit|
@@ -30,8 +30,8 @@
 
 # 3] Movement unit
 
-| Movement unit | Interactions | Casing unit | Obstacle detection unit |
-|---------------|--------------|-------------|-------------------------|
+| Movement unit | Interactions | Casing unit | Obstacle detection unit |Justification|
+|---------------|--------------|-------------|-------------------------|-------------|
 | | Material | No | No |There is no transfer of materials to movement unit from either obstacle detection unit or casing unit|
 | | Energy | No | No |There is no transfer of energy to movement unit from either obstacle detection or casing unit|
 | | Data | No | Yes |Obstacle detection unit detects the obstacle and transfer data to movement unit and lets it know if their is a free space to move ahead but their is no data transfer between movement unit and casing unit|
