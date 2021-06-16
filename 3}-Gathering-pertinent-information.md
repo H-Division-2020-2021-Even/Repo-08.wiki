@@ -35,6 +35,14 @@ In order to create this project we will need:
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/project%20components.jpg?raw=true).
 
 
+# 3.2 PASSIVE AND ACTIVE STABILITY :-
+
+when a Quadruped is standing on 4 legs it is passively stable because it doesn't need an control or adjustment to stay upright.
+when it is walking it has options : 
+it can maintain passive stability while walking by keeping three legs on the ground and reaching out with the fourth(Creep Gait Algorithm). 
+It can also use active stability to move faster (Trot Gait Algorithm).
+
+
 
 
 
