@@ -35,9 +35,10 @@ SPIDER DESIGN
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%20DESIGN.jpg)
 
 CONCEPT 3:
-|     SPIDER BOT      |         TOP VIEW          |          SIDE VIEW          |
-|---------------------|---------------------------|-----------------------------|
-| ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/concept.JPG?raw=true) | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/top%20view.jpeg?raw=true) | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/side%20view.jpeg?raw=true) |
+Spider bot
+|         TOP VIEW          |          SIDE VIEW          |
+|---------------------------|-----------------------------|
+ ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/top%20view.jpeg?raw=true) | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/side%20view.jpeg?raw=true) |
 
 It can detect obstacles using IR sensor.
 
@@ -45,9 +46,7 @@ Source:https://www.thingiverse.com/thing:2874525
 
 CONCEPT 4:
 
-|   BOT DESIGN   |       TOP VIEW    |
-|----------------|-------------------|
-| ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/cheetah.jpg?raw=true) | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Top%20view(cheetah).jpeg?raw=true) |
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Top%20view(cheetah).jpeg?raw=true) 
 
 It can detect obstacles using Ultrasonic HC-SR04 sensor.
 
