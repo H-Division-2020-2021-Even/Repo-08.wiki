@@ -29,11 +29,11 @@
 
 |Objectives| Weightage| Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|----------------|-----------------|------------------|-----------------|
-|      Size    | 7|   datum | comparetively larger then the expected size| compact in size and easy to carry| larger in size and requires a big area while walking|
+|      Size    | 7|   datum |
 |Cost|5|datum|budget is higher then expected |fits in the budget |higher then the budget|
 |User control|6|datum|remote control and can be easily operated| easily controlled by remote| remote control and is battery operated|
 |Object detection|9|datum|it can detect the object and stop| it can detect the objects but requires some time to stop| senses the object from the distance and stops quickly |
-|Weight|7|datum|easily moves around(light weight)|bit heavy in weight |weights as expected|
+|Weight|7|datum|
 |Speed of the bot|8|datum|walks slowly| moves a bit quickly| speed is not as expected|
 
 ## **6.3 Selected Design**
