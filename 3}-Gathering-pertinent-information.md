@@ -1,5 +1,6 @@
 
 INTRODUCTION TO SPIDER BOT 
+|---------------------------|
 As its name defines it, our robot is a basic representation of the spider movements but it will not perform exactly the same body moves since we are using only four legs instead of eight legs.
 
 Named also a Quadrupedrobot since it has four legs and make its movements using these legs, the movement of each leg is related to the other legs in order to identify the robot body position and also to control the robot body balance.
