@@ -30,6 +30,15 @@ CONCEPT 1:
 
 CONCEPT 2:
 
+|                                 MAIN BODY PART OF SPIDER BOT                                                    |
+|-----------------------------------------------------------------------------------------------------------------|
+| ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/MAIN%20BODY%20PARTS%20OF%20SPIDER%20BOT.jpeg)|
+
+
+|                                   PARTS OF SPIDER BOT                                                       |
+|-------------------------------------------------------------------------------------------------------------|
+| ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/PARTS%20OF%20SPIDER%20BOT.jpeg)          |  
+
 SPIDER ROBOT
 
 |          Side view                                                                         |  Top View |
