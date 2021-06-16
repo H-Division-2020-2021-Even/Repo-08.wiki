@@ -32,23 +32,15 @@ CONCEPT 2:
 
 SPIDER ROBOT
 
-|          SIDE VIEW                                                                          |
-|---------------------------------------------------------------------------------------------|
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/side%20view.jpeg?raw=true) |
-
-CONCEPT 3:
-
-SPIDER ROBOT
-
-|         TOP VIEW                                                                            |    
-|---------------------------------------------------------------------------------------------|
- ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/top%20view.jpeg?raw=true) 
+|          Side view                                                                         |  Top View |
+|---------------------------------------------------------------------------------------------|----------|
+|![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/side%20view.jpeg?raw=true) |![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/top%20view.jpeg?raw=true) |
 
 It can detect obstacles using IR sensor.
 
 Source:https://www.thingiverse.com/thing:2874525
 
-CONCEPT 4:
+CONCEPT 3:
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Top%20view(cheetah).jpeg?raw=true) 
 
