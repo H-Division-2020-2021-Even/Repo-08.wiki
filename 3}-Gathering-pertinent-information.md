@@ -21,15 +21,16 @@ You will find quadrupeds abundant in nature, because four legs allow for passive
 # 3.1 COMPONENTS :-
 
 In order to create this project we will need:
-
-* The PCB that we've order it from JLCPCB
-* 12 Servo motors as you remember 3 servos for each leg
-* One Arduino Nano
-* HC-06 Bluetooth module
-* One OLED Display screen
-* 5mm RGB LEDs
-* Some header connectors
-* And the robot body pieces that you need to print them using a 3D printer
+| Sl.No | Components |
+|-------|------------|
+| 1 | The PCB that we've order it from JLCPCB |
+ | 2 | 12 Servo motors as you remember 3 servos for each leg|
+| 3 | One Arduino Nano |
+| 4 |  HC-06 Bluetooth module |
+ | 5 | One OLED Display screen |
+ | 6 | 5mm RGB LEDs |
+ | 7 | Some header connectors |
+ | 8 |And the robot body pieces that you need to print them using a 3D printer |
 
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/project%20components.jpg?raw=true).
