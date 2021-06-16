@@ -1,6 +1,6 @@
 # **CONCEPT SELECTION**
 
-## **6.1 Pugh Chart**
+## **6.1 PUGH CHART**
 
  Weightage for the selected objectives:
 
@@ -25,7 +25,7 @@
 |- Score|||22|29| 31| 
 |Total |||9|-1|-3|
 
-## **6.2 Justification**
+## **6.2 JUSTIFICATION**
 
 |Objectives| Weightage| Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|----------------|-----------------|------------------|-----------------|
@@ -36,7 +36,7 @@
 |Weight|7|datum|weights heavily |weights as expected| light weight|
 |Speed of the bot|8|datum|walks slowly| moves a bit quickly| speed is not as expected|
 
-## **6.3 Selected Design**
+## **6.3 SELECTED DESIGN**
 
 ### **Concept 1**
 | Spider Bot | Robot leg |
