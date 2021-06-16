@@ -30,11 +30,7 @@ CONCEPT 1:
 
 CONCEPT 2:
 
-SPIDER DESIGN
-|---------------------------------------------------------------------------------------|
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%20DESIGN.jpg)
 
-CONCEPT 3:
 Spider bot
 |         TOP VIEW          |          SIDE VIEW          |
 |---------------------------|-----------------------------|
