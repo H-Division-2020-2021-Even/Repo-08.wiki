@@ -28,6 +28,7 @@
 |-------|------------|
 | 1 | Battery operated |
 | 2 | Semi-automatic |
+| 3 | Mobile app controlled |
 
 #  4.4 Constraints
 | Sl.No. | Constraints |
