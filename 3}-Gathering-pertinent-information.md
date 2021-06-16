@@ -12,6 +12,9 @@ Using robots nowadays is very common, and people use them in many applications. 
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/spider.jpg?raw=true)
 
+**OVERVIEW**
+
+The volume implies the crawler can only download a limited number of the Web pages within a given time, so it needs prioritize its downloads. The high rate of change can imply the pages might have already been updated or even deleted.
 The main purpose of moving to legged robots is that they can handle irregular terrain with ease when compared with wheeled robots. It can be done by implementing crawl gait (pattern of movement) in which one leg will be in air and remaining three legs should be in contact with the ground while moving.
 
 The crawl gait (which is also known as quadruped gait), as in a bio-mimic spider bot can be converted into a program and embedded into microcontroller which instructs servo motor to move in desired positions.
