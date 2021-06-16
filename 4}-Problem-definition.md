@@ -18,7 +18,7 @@
 # 4.2 Functions 
 | Sl.No |    Functions    |
 |-------|-----------------|
-| 1 | The bot should be able to crawl |
+| 1 | The bot is able move in the desired direction|
 | 2 | The bot should be able to move backward |
 | 3 | Obstacle detection |
 | 4 | LED indication when approaches near obstacle |
