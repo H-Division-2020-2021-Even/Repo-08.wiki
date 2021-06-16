@@ -32,7 +32,7 @@ In order to create this project we will need:
 * And the robot body pieces that you need to print them using a 3D printer
 
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/project%20components.jpg?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/project%20components.jpg?raw=true).
 
 
 
