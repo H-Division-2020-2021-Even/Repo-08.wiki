@@ -51,11 +51,7 @@ Source:https://www.thingiverse.com/thing:2874525
 
 CONCEPT 3:
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Top%20view(cheetah).jpeg?raw=true) 
-
-It can detect obstacles using Ultrasonic HC-SR04 sensor.
-
-Source:https://create.arduino.cc/projecthub/jegatheesan/baby-mit-cheetah-robot-v2-autonomous-and-rc-db9732
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/857(3).jpg?raw=true)
 
 
 
