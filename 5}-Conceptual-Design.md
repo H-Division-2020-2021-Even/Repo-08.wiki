@@ -49,7 +49,7 @@ CONCEPT 4:
 |----------------|-------------------|
 | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/cheetah.jpg?raw=true) | ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Top%20view(cheetah).jpeg?raw=true) |
 
-It can detect obstacles using HC-SR04 Ultrasonic sensor.
+It can detect obstacles using Ultrasonic HC-SR04 sensor.
 
 Source:https://create.arduino.cc/projecthub/jegatheesan/baby-mit-cheetah-robot-v2-autonomous-and-rc-db9732
 
