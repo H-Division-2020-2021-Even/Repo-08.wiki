@@ -21,7 +21,7 @@
 | 1 | The bot should be able to crawl |
 | 2 | The bot should be able to move backward |
 | 3 | Obstacle detection |
-| 4 | Movement of bot on user demand |
+| 4 | LED indication when approaches near obstacle |
 
 # 4.3 Objectives
 | Sl.No | Objectives |
