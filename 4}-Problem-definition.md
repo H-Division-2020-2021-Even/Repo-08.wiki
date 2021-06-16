@@ -33,7 +33,7 @@
 | Sl.No. | Constraints |
 |--------|-------------|
 | 1 | 4 legged bot |
-| 2 | Maximum weight of bot should be 1 kg |
+| 2 | Maximum weight of bot should be 400g |
 | 3 | Budget must be around Rs.4000 |
 | 4 | Speed of the bot should be 1 step per second |
 | 5 | Dimensions of bot are 6 inch x 6 inch x 4 inch |
