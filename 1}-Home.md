@@ -4,10 +4,10 @@ Our attempts to mimic animal motion have resulted in many technological advances
 
 # TEAM DETAILS:
 
-| Sl.No | Name | Roll No | USN |
-|-------|------|---------|-----|
-| 1 | Sudeep Pingulkar | 820 | 01fe20bcs070 |
-| 2 | Lohit Gangolli | 829 | 01fe20bcs007 |
-| 3 | Nidhi Darak | 857 | 01fe20bec004 |
-| 4 | Ashrita Gaonkar | 824 | 01fe20bcs001 |
+| Sl.No | Name | Roll No | USN | Github ID |
+|-------|------|---------|-----|-----------|
+| 1 | Sudeep Pingulkar | 820 | 01fe20bcs070 | SudeepPingulkar |
+| 2 | Lohit Gangolli | 829 | 01fe20bcs007 | LOHIT-VINAYAK-GANGOLLI |
+| 3 | Nidhi Darak | 857 | 01fe20bec004 | NidhiADarak |
+| 4 | Ashrita Gaonkar | 824 | 01fe20bcs001 | Ashritagaonkar |
 
