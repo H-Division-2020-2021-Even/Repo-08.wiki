@@ -36,9 +36,9 @@
 | 2 | Maximum weight of bot should be 1 kg |
 | 3 | Budget must be around Rs.4000 |
 | 4 | Speed of the bot should be 1 step per second |
-| 5 | Dimensions of bot are 1ft x 1ft x 0.5ft |
+| 5 | Dimensions of bot are 6 inch x 6 inch x 4 inch |
 
 # 4.5 Problem definition
 
-Designing a robot which mimics spider. The robot should have the ability to sense the obstacle and it should be able to take one step per second . It should be semi-automatic and  battery operated. The robot must cost around Rs.4000. The dimensions of bot should be 1ft x 1ft x 0.5ft and it should weigh less than 1 kg.
+Designing a robot which mimics spider. The robot should have the ability to sense the obstacle and it should be able to take one step per second . It should be semi-automatic and  battery operated. The robot must cost around Rs.4000. The dimensions of bot should be 6 inch x 6 inch x 4 inch and it should weigh less than 1 kg.
 
