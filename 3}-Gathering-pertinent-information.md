@@ -11,7 +11,7 @@ Using robots nowadays is very common, and people use them in many applications. 
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/spider.jpg?raw=true)
 
-**OVERVIEW**
+# 3.2 OVERVIEW:-
 
 The volume implies the crawler can only download a limited number of the Web pages within a given time, so it needs prioritize its downloads. The high rate of change can imply the pages might have already been updated or even deleted.
 The main purpose of moving to legged robots is that they can handle irregular terrain with ease when compared with wheeled robots. It can be done by implementing crawl gait (pattern of movement) in which one leg will be in air and remaining three legs should be in contact with the ground while moving.
@@ -23,7 +23,7 @@ You will find quadrupeds abundant in nature, because four legs allow for passive
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Quadruped-Robot-Assembly.jpg?raw=true)
 
-# 3.1 COMPONENTS :-
+# 3.3 COMPONENTS :-
 
 In order to create this project we will need:
 | Sl.No | Components | Cost |
@@ -44,7 +44,7 @@ In order to create this project we will need:
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/project%20components.jpg?raw=true).
 
 
-# 3.2 PASSIVE AND ACTIVE STABILITY :-
+# 3.4 PASSIVE AND ACTIVE STABILITY :-
 
 When a Quadruped is standing on 4 legs it is passively stable because it doesn't need an control or adjustment to stay upright.
 when it is walking it has options : 
