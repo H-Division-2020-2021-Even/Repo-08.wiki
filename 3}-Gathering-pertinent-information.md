@@ -28,14 +28,14 @@ You will find quadrupeds abundant in nature, because four legs allow for passive
 In order to create this project we will need:
 | Sl.No | Components | Cost |
 |-------|------------|------|
-| 1 | Bluetooth HC-05 module | Rs. 450 |
+| 1 | Bluetooth HC-05 module | Rs. 300 |
 | 2 | One Arduino Nano V3 | Rs. 500 |
 | 3 | Ultrasonic HC-SR04 senior | Rs. 200 |
-| 4 |  Jumper wires for arduino  | Rs. 250 |
+| 4 |  Jumper wires for arduino  | Rs. 100|
 | 5 | Two LED indicators | Rs. 30 |
-| 6 | Custom PCB | Rs. 150 |
-| 7 | Two rechargeable  battery | Rs.800 | 
-| 8 |  Nine MG90S servo motors | Rs.2250 |
+| 6 | Custom PCB | Rs. 100 |
+| 7 | Two rechargeable  battery | Rs.700 | 
+| 8 |  Nine MG90S servo motors | Rs.1800 |
 
 
  
