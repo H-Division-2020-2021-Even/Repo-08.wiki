@@ -59,6 +59,8 @@ CONCEPT 4: TOP VIEW
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Top%20view(cheetah).jpeg?raw=true)
 
+It can detect obstacles using HC-SR04 Ultrasonic sensor.
+
 
 
 
