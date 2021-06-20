@@ -51,6 +51,8 @@ when it is walking it has options :
 it can maintain passive stability while walking by keeping three legs on the ground and reaching out with the fourth(Creep Gait Algorithm). 
 It can also use active stability to move faster (Trot Gait Algorithm).
 
+SOURCE:https://create.arduino.cc/projecthub/diyguyChris/arduino-spider-robot-quadruped-57b832?ref=search&ref_id=spider&offset=2
+
 
 
 
