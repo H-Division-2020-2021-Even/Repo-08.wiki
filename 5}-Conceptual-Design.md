@@ -2,13 +2,13 @@
 
 | Sl.No |  Functions |
 |-------|------------|
-| 1 | Detect obstacles |
+| 1 | Sensing obstacles |
 | 2 | Taking action accordingly |
 | 3 | Detect free space |
 | 4 | Movement of bot through app |
 | 5 | Move backward |
-| 6 | Casing |
-| 7 |  Mechanical support for legs |
+| 6 | LED indication signal when obstacle is detected |
+
 
 #  5.2 MORPHOLOGICAL CHART :
 
