@@ -19,7 +19,7 @@ The main purpose of moving to legged robots is that they can handle irregular te
 The crawl gait (which is also known as quadruped gait), as in a bio-mimic spider bot can be converted into a program and embedded into microcontroller which instructs servo motor to move in desired positions.
 
 
-You will find quadrupeds abundant in nature, because four legs allow for passive stability, or the ability to stay standing without actively adjusting position. The same is true of robots. A four-legged robot is cheaper and simpler than a robot with more legs, yet it can still achieve stability. Components required to make bot are as follows.
+You will find quadrupeds abundant in nature, because four legs allow for passive stability, or the ability to stay standing without actively adjusting position. The same is true of robots. A four-legged robot is cheaper and simpler than a robot with more legs, yet it can still achieve stability. 
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Quadruped-Robot-Assembly.jpg?raw=true)
 
