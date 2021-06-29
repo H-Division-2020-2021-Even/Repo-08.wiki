@@ -1,16 +1,20 @@
 3d Model :-     
-**1.Arduino**
+**1. Arduino**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Arduino%20uno.jpg?raw=true)
 
-**2.Bluetooth module**
+**2. Bluetooth module**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Bluetooth%20module.jpg?raw=true)
 
-**3.Servo toy motor**
+**3. Servo toy motor**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Servo%20toy%20motor.png?raw=true)
 
-**4.Robot arm**
+**4. Robot arm**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Robot%20arm.jpg?raw=true)
+
+**5. Bot leg**
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Bot%20leg.png?raw=true)
