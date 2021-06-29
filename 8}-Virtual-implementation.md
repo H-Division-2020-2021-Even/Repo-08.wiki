@@ -6,3 +6,7 @@
 **2.Bluetooth module**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Bluetooth%20module.jpg?raw=true)
+
+**3.Servo toy motor**
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Servo%20toy%20motor.png?raw=true)
