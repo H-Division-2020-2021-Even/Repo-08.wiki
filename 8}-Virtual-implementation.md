@@ -22,3 +22,7 @@
 **6. Battery**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Battery.jpg?raw=true)
+
+**7. Leg assembly**
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Leg%20assembly.jpg?raw=true)
