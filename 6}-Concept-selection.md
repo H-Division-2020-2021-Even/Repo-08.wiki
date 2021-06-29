@@ -36,6 +36,9 @@
 |Weight|7|datum|weights heavily |weights as expected| light weight|
 |Speed of the bot|8|datum|walks slowly| moves a bit quickly| speed is not as expected|
 
+
+
+
 ## **6.3 SELECTED DESIGN**
 
 ### **Concept 1**
