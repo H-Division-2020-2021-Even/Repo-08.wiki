@@ -29,4 +29,4 @@
 
 **8.Bot assembly**
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Spider%20bot%20assembly.jpg?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/assembly2.jpg?raw=true)
