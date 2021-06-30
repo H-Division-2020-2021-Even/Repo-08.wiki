@@ -5,7 +5,7 @@
 
 **2. Bluetooth module**
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Bluetooth%20module.jpg?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/bs.jpg?raw=true)
 
 **3. Servo toy motor**
 
@@ -15,7 +15,7 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/arm%20arm.jpg?raw=true)
 
-**5. Bot leg**
+**5. Robot leg**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/leg%202.png?raw=true)
 
