@@ -13,7 +13,7 @@
 
 **4. Robot arm**
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Robot%20arm.jpg?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/arm%20arm.jpg?raw=true)
 
 **5. Bot leg**
 
