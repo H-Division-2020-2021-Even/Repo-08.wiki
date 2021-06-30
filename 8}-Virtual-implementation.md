@@ -17,7 +17,7 @@
 
 **5. Bot leg**
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Bot%20leg.png?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/leg%202.png?raw=true)
 
 **6. Battery**
 
