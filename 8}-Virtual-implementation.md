@@ -9,7 +9,7 @@
 
 **3. Servo toy motor**
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Servo%20toy%20motor.png?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/stm.png?raw=true)
 
 **4. Robot arm**
 
