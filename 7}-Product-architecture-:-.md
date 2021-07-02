@@ -1,16 +1,16 @@
-# 7.1 FUNCTION TREE 
+# 7.1 FUNCTION TREE :-
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/1234.png?raw=true)
 
-# 7.2 LIST OF ALL IDENTIFIED SUB-FUNCTIONS 
+# 7.2 LIST OF ALL IDENTIFIED SUB-FUNCTIONS :-
 
 1. Casing unit
 2. Obstacle detection unit
 3. Movement of bot
 
-# 7.3 INTERACTION BETWEEN SUB-SYSTEMS
+# 7.3 INTERACTION BETWEEN SUB-SYSTEMS:-
 
-# 1] Casing Unit
+# 1] Casing Unit:-
 
 | Casing unit | Interactions | Obstacle detection unit | Movement unit |Justification|
 |-------------|--------------|-------------------------|---------------|-------------|
@@ -19,7 +19,7 @@
 | | Data | No | No | There is no data transfer in obstacle unit or movement unit to casing unit|
 | | Spatial | Yes | Yes | The spatial interaction materialize between both movement unit and casing unit as it includes arrangement comparable to casing unit|
 
-# 2] Obstacle detection unit
+# 2] Obstacle detection unit:-
 
 | Obstacle detection unit | Interactions | Casing unit | Movement unit |Justification|
 |-------------------------|--------------|-------------|---------------|-------------|
@@ -28,7 +28,7 @@
 | | Data | No | Yes |As the data permits the bot to know the obstacle and free space so that it can move ahead and there's a data transfer obstacle between obstacle detection unit to movement unit|
 | | Spatial | No |  Yes |There is a interaction between the obstacle unit and the casing unit because it detects the obstacle and allows the bot move ahead in a free space|
 
-# 3] Movement unit
+# 3] Movement unit:-
 
 | Movement unit | Interactions | Casing unit | Obstacle detection unit |Justification|
 |---------------|--------------|-------------|-------------------------|-------------|
