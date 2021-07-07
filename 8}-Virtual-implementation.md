@@ -35,8 +35,10 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Spider%20Man.jpg?raw=true)
 
-**Function chart**
+**Flow chart**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/1625645137941.jpg?raw=true)
 
 **Circuit**
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/1625643837319%20(1).jpg?raw=true)
