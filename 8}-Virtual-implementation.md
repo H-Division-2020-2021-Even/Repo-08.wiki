@@ -36,3 +36,5 @@
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Spider%20Man.jpg?raw=true)
 
 **Function chart**
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/1625645137941.jpg?raw=true)
