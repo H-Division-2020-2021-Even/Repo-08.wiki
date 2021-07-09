@@ -43,7 +43,7 @@
 
 Circuit
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%203D%20CIRCUIT.png?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%203D%20CIRCUIT%20(1).png?raw=true)
 
 ## BILL OF MATERIALS(BOM) ##
 
