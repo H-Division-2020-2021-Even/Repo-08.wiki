@@ -27,7 +27,7 @@
 
 **7. Leg assembly**
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/assembly%201.jpg?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Bot%20leg%20new.jpg?raw=true)
 
 **8.Bot assembly**
 
