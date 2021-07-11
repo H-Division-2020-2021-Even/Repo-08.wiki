@@ -1,6 +1,7 @@
 
 
-## 3D Model ##   
+## 8.1 3D MODEL ##   
+
 **1. Arduino**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/au.jpg?raw=true)
@@ -33,7 +34,7 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/1625894006420.png?raw=true)
 
-**Flow chart**
+**8.2 FLOW CHART**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/FLOWCHART.png)
 
@@ -41,11 +42,11 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/AAAAAAA.png?raw=true)
 
-Circuit
+# 8.3 CIRCUIT
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%203D%20CIRCUIT%20(1).png?raw=true)
 
-## BILL OF MATERIALS(BOM) ##
+## 8.4 BILL OF MATERIALS(BOM) ##
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/BOM.png?raw=true)
 
