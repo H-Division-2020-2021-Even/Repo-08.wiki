@@ -52,7 +52,7 @@
 
 ## 8.5 BILL OF MATERIALS(BOM) ##
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/BOM.png?raw=true)
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/BOM1.png?raw=true)
 
 
 
