@@ -38,15 +38,15 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/FLOWCHART.png)
 
-# OBJECT DETECTION CIRCUIT
+# 8.3 OBJECT DETECTION CIRCUIT
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/AAAAAAA.png?raw=true)
 
-# 8.3 CIRCUIT
+# 8.4 CIRCUIT
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%203D%20CIRCUIT%20(1).png?raw=true)
 
-## 8.4 BILL OF MATERIALS(BOM) ##
+## 8.5 BILL OF MATERIALS(BOM) ##
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/BOM.png?raw=true)
 
