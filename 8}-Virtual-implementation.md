@@ -40,6 +40,8 @@
 
 **10.Side view**
 
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Side%20view.jpeg?raw=true)
+
 **11.Top view**
 
 # 8.2 FLOW CHART
