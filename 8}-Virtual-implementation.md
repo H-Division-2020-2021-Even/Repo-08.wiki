@@ -26,11 +26,15 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/WhatsApp%20Image%202021-07-11%20at%208.12.18%20PM.jpeg?raw=true)
 
-**7. Leg assembly**
+7. **Ultrasonic sensor**
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/WhatsApp%20Image%202021-07-09%20at%2011.07.32%20PM.jpeg?raw=true)
+
+**8.Leg assembly**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Bot%20leg%20new.jpg?raw=true)
 
-**8.Bot assembly**
+**9.Bot assembly**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/1625894006420.png?raw=true)
 
