@@ -34,11 +34,11 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/1625894006420.png?raw=true)
 
-**8.2 FLOW CHART**
+# 8.2 FLOW CHART
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/FLOWCHART.png)
 
-**Object Detection Circuit**
+# OBJECT DETECTION CIRCUIT
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/AAAAAAA.png?raw=true)
 
