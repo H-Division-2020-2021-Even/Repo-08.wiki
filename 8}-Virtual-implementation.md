@@ -54,6 +54,12 @@ Obstacle detection unit
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Obstacle%20detection%20chart.jpg?raw=true)
 
+ Movement unit
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Movement%20of%20bot.png?raw=true)
+
+Flow chart
+
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/FLOWCHART.png)
 
 # 8.3 OBJECT DETECTION CIRCUIT
