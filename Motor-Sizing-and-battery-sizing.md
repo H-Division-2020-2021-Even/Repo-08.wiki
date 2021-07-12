@@ -26,7 +26,7 @@
 By comparing different types of servo motors, we need SG90S Servo Motors.
 
 
-## 8.2 Battery Sizing:
+## 8.2 Power Calculation:
 
 |SL NO.|Components|Quantity|Voltage Required|Current drawn|
 |------|----------|--------|----------------|-------------|
