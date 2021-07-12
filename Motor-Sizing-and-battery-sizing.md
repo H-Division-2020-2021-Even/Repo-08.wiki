@@ -1,6 +1,7 @@
 ## 8.1 Motor Sizing:
 
 **Knowns:-**
+
 *Acceleration due to gravity(g) = 9.8 m/s^
 
 *Mass to hold = 400g
