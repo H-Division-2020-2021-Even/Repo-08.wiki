@@ -29,6 +29,7 @@ By comparing different types of servo motors, we need SG90S Servo Motors.
 ## 8.2 Battery Sizing:
 
 |SL NO.|Components|Quantity|Voltage Required|Current drawn|
+|------|----------|--------|----------------|-------------|
 |1|Servo motor|9|6V|650mA|
 |2|Ultrasonic sensor|1|5V|15mA|
 |3|Arduino|1|6V|100mA|
