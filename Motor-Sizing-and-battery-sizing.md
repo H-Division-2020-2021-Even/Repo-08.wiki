@@ -1,1 +1,22 @@
-MSBS
+## 8.1 Motor Sizing:
+
+**Knowns:-**
+*Acceleration due to gravity(g) = 9.8 m/s^
+*Mass to hold = 400g
+*Coefficient of friction = 0.9
+*FOS = 1.5
+
+## Weight of leg = density * volume
+1) Volume = L*B*H = 90 * 25 * 5 mm = 11250 mm^3 = 11.250 cm^3
+
+2) Density of acrylic sheet = 1.185 g/cm^3
+
+3) Mass = 1.185 * 11.25 g = 13.331g = 0.01331 Kg
+
+4) Force = m(in Kg) * g = 0.01331 * 9.8 = 0.13044 N
+
+5) Torque = F * radius = 0.01331 * 0.090 = 0.01174 Nm = 0.1174 Kg-cm
+
+6) Total torque = Torque * FOS = 0.1174 * 1.5 = 0.1761 Kg-cm
+
+By comparing different types of servo motors, we need SG90S Servo Motors.
