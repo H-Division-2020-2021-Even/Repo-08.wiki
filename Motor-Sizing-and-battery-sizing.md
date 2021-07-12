@@ -11,7 +11,7 @@
 *FOS = 1.5
 
 ## Weight of leg = density * volume
-1) Volume = L*B*H = 90 * 25 * 5 mm = 11250 mm^3 = 11.250 cm^3
+1) Volume = L * B * H = 90 * 25 * 5 mm = 11250 mm^3 = 11.250 cm^3
 
 2) Density of acrylic sheet = 1.185 g/cm^3
 
