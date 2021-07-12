@@ -24,3 +24,6 @@
 6) Total torque = Torque * FOS = 0.1174 * 1.5 = 0.1761 Kg-cm
 
 By comparing different types of servo motors, we need SG90S Servo Motors.
+
+
+## 8.2 Battery Sizing:
