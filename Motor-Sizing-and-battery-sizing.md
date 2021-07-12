@@ -2,8 +2,11 @@
 
 **Knowns:-**
 *Acceleration due to gravity(g) = 9.8 m/s^
+
 *Mass to hold = 400g
+
 *Coefficient of friction = 0.9
+
 *FOS = 1.5
 
 ## Weight of leg = density * volume
