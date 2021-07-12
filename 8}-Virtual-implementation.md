@@ -50,6 +50,10 @@
 
 # 8.2 FLOW CHART
 
+Obstacle detection unit
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Obstacle%20detection%20chart.jpg?raw=true)
+
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/FLOWCHART.png)
 
 # 8.3 OBJECT DETECTION CIRCUIT
