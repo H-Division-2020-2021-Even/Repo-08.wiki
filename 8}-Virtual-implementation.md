@@ -41,11 +41,11 @@
 **10.Side view**
 | Side view 1 | side view 2 |
 |-------------|-------------|
-|![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Side%20view.jpeg?raw=true)| |
+|![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Side%20view.jpeg?raw=true)| ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/1626055095847.png?raw=true)|
 
 **11.Top view**
-
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Top%20view.jpeg?raw=true)
+| Top view 1 | Top view 2 |
+|![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Top%20view.jpeg?raw=true)| |
 
 # 8.2 FLOW CHART
 
