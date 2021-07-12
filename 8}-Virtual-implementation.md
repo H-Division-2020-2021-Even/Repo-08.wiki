@@ -39,8 +39,9 @@
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Spider%20assembly.jpeg?raw=true)
 
 **10.Side view**
-
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Side%20view.jpeg?raw=true)
+| Side view 1 | side view 2 |
+|-------------|-------------|
+|![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Side%20view.jpeg?raw=true)| |
 
 **11.Top view**
 
