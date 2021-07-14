@@ -50,7 +50,7 @@
 
 # 8.2 FLOW CHART
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/FLOWCHART.png)
+
 
 # 8.3 OBJECT DETECTION CIRCUIT
 
