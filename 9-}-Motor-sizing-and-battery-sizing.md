@@ -50,3 +50,5 @@ Required mAh = Total current * No of hours
                  
 Number of hours = 2 
 
+Required mAh = 14328 mAh
+
