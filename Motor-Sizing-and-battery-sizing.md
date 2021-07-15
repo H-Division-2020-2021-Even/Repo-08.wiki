@@ -40,6 +40,11 @@ For 5v total current = 15+5 = 20 mA
 
 For 6v total current = (650 * 9 )+100= 5950 mA.
 
+Total current = 5950 + 20 = 5970mA
+
 FOS = 1.2
+
+Stall current = Total current * FOS = 5970 * 1.2 = 7164 mA 
+                 
 
 
