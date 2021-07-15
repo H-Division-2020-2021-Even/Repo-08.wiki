@@ -35,3 +35,7 @@ By comparing different types of servo motors, we need 9 SG90S Servo Motors.
 |3|Arduino|1|6V|100mA|
 |4|IR Sensor|1|5V|5mA|
 
+For 5v total current is 20 A
+For 6v total current is 750 A
+
+
