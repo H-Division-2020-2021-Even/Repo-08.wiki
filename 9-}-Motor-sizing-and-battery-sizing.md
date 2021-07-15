@@ -44,7 +44,9 @@ Total current = 5950 + 20 = 5970mA
 
 FOS = 1.2
 
-Stall current = Total current * FOS = 5970 * 1.2 = 7164 mA 
-                 
+Total current = Total current * FOS = 5970 * 1.2 = 7164 mA 
 
+Required mAh = Total current * No of hours
+                 
+Number of hours = 2 
 
