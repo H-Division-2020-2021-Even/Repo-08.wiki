@@ -52,6 +52,8 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/IMG-20210714-WA0006.jpg?raw=true)
 
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/I%20chart.jpeg?raw=true)
+
 # 8.3 OBJECT DETECTION CIRCUIT
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/AAAAAAA.png?raw=true)
