@@ -42,7 +42,7 @@
 
 # 8.3 OBJECT DETECTION CIRCUIT
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/AAAAAAA.png?raw=true)
+![]()
 
 # 8.4 CIRCUIT
 
