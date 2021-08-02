@@ -52,3 +52,5 @@ Number of hours = 2
 
 Required mAh = 14328 mAh
 
+Therefore, we require around 14328mAh, 9V battery to run our bot.
+
