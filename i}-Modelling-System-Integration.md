@@ -21,3 +21,11 @@
 ## Flow Chart
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/I%20chart.jpeg?raw=true)
+
+## CIRCUIT
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/SPIDER%203D%20CIRCUIT%20(1).png?raw=true)
+
+## BILL OF MATERIALS(BOM) 
+
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/BOM1.png?raw=true)
