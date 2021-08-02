@@ -46,10 +46,6 @@
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Movement%20unit%20flow%20chart.jpg?raw=true)
 
 
-**Integrated Flow Chart**
-
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/I%20chart.jpeg?raw=true)
-
 # 8.3 OBJECT DETECTION CIRCUIT
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/AAAAAAA.png?raw=true)
