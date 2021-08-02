@@ -2,7 +2,7 @@
 
 ## **6.1 PUGH CHART**
 
- Weightage for the selected objectives:
+Weightage for the selected objectives:
 
 |Objectives |Weightage|
 |----------|---------|
