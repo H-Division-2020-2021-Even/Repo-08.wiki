@@ -39,10 +39,6 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/IMG-20210714-WA0006.jpg?raw=true)
 
-## For Movement Unit
-
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Movement%20unit%20flow%20chart.jpg?raw=true)
-
 
 # 8.3 OBJECT DETECTION CIRCUIT
 
