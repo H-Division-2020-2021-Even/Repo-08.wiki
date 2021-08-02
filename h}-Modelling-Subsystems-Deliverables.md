@@ -6,19 +6,19 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/au.jpg?raw=true)
 
-**2. Bluetooth module**
+**2. Bluetooth Module**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/bs.jpg?raw=true)
 
-**3. Servo toy motor**
+**3. MG90S Servo Motor**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/stm.png?raw=true)
 
-**4. Robot arm**
+**4. Robot Arm**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/arm%20arm.jpg?raw=true)
 
-**5. Robot leg**
+**5. Robot Leg**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/leg%202.png?raw=true)
 
@@ -26,13 +26,11 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/WhatsApp%20Image%202021-07-11%20at%208.12.18%20PM.jpeg?raw=true)
 
-7. **Ultrasonic sensor**
+ **7. Ultrasonic Sensor**
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/WhatsApp%20Image%202021-07-09%20at%2011.07.32%20PM.jpeg?raw=true)
 
-**8.Leg assembly**
 
-![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/Bot%20leg%20new.jpg?raw=true)
 
 
 # 8.2 FLOW CHART
