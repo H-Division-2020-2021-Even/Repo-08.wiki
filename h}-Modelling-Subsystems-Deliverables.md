@@ -61,6 +61,8 @@
 
 ## BOM for casing unit
 
+![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/BOM%20for%20cu.png?raw=true)
+
 
 
 
