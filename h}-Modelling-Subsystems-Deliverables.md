@@ -58,8 +58,7 @@
 
 ![](https://github.com/H-Division-2020-2021-Even/Repo-08/blob/main/BOM_2.png?raw=true)
 
-## BOM for casing unit
-![]()
+
 
 
 
